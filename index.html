@@ -4,71 +4,139 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cherisphine Odhiambo Omiti | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-  :root{--dark:#1f1a17;--wood:#8a5a3b;--cream:#f7f2ec;--text:#3b332e}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:system-ui,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
-  h1,h2{font-family:Georgia,serif;color:var(--dark);line-height:1.15}
-  nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.2rem 6vw}
-  nav a{color:var(--dark);text-decoration:none;margin-left:1.2rem}
-  .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center;padding:3rem 6vw}
-  h1{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1rem}
-  .hero img{width:100%;max-width:440px;justify-self:center;border-radius:12px;box-shadow:18px 18px 0 var(--wood)}
-  .btn{display:inline-block;margin-top:1.5rem;padding:.8rem 1.6rem;background:var(--dark);color:#fff;border-radius:6px;text-decoration:none}
-  section{padding:4rem 6vw}
-  section:nth-of-type(even){background:#fff}
-  h2{font-size:2rem;margin-bottom:1.5rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem}
-  .card{border-top:4px solid var(--wood);background:var(--cream);padding:1.5rem;border-radius:6px}
-  footer{background:var(--dark);color:#ddd;text-align:center;padding:2rem}
-  @media(max-width:760px){.hero{grid-template-columns:1fr}}
+:root{--bg:#08071a;--card:#110f2a;--line:#262250;--purple:#8b4dff;--text:#c9c6e0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{color:#fff;line-height:1.2}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+h1 span{color:var(--purple)}
+h2{font-size:2rem;margin-bottom:1rem}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:20px}
+nav .links a{margin-right:20px}
+nav .links a:hover{color:var(--purple)}
+.logo{color:#fff;font-weight:700;font-size:1.2rem}
+.btn{display:inline-block;background:var(--purple);color:#fff;border:1px solid var(--purple);border-radius:30px;padding:10px 24px;font:600 14px Poppins,sans-serif;cursor:pointer}
+.btn.out{background:none}
+.tag{display:inline-block;background:#241a55;color:#d9ccff;border-radius:20px;padding:3px 14px;font-size:12px;margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+section{padding-top:70px}
+.hero p{margin:18px 0 24px;max-width:430px}
+.photo{position:relative;max-width:360px;width:100%;justify-self:center}
+.photo::before{content:"";position:absolute;inset:40px 75% -18px -30px;background:linear-gradient(#a77bff,#4b2bbf);border-radius:14px}
+.photo img{position:relative;width:100%;display:block;border-radius:14px;box-shadow:0 0 60px #8b4dff66}
+.script{position:absolute;right:-12px;top:30%;font:600 2rem/1 Caveat,cursive;color:#d5bfff;transform:rotate(-8deg);text-shadow:0 2px 8px #000}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card b{color:#fff;font-size:1.5rem;display:block}
+.icon{display:inline-block;background:#241a55;color:var(--purple);border-radius:10px;padding:6px 14px;font-size:1.4rem;margin-bottom:12px}
+.panel{min-height:280px;border-radius:14px;background:radial-gradient(circle at 30% 30%,#5b2fd0,#171233 70%);display:grid;place-items:center;font:600 2.8rem/1.1 Caveat,cursive;color:#e3d5ff;text-align:center}
+.filters{margin:14px 0 22px;display:flex;gap:10px;flex-wrap:wrap}
+.filters button{padding:7px 18px}
+.thumb{height:130px;border-radius:10px;margin-bottom:14px;background:linear-gradient(135deg,#8b4dff,#1b1545)}
+form{display:grid;gap:12px}
+input,textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;color:#fff;font-family:Poppins,sans-serif}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 24px;text-align:center}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<nav>
-  <strong>C. O. Omiti</strong>
-  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<nav class="wrap">
+  <a class="logo" href="#home">C. O. Omiti</a>
+  <div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+  <a class="btn out" href="#contact">Let's Talk →</a>
 </nav>
 
-<header class="hero">
+<main class="wrap">
+<section id="home" class="two hero">
   <div>
-    <p>Hello, I am</p>
-    <h1>Cherisphine Odhiambo Omiti</h1>
-    <p>[Your job title] based in [Town], Kenya.</p>
-    <a class="btn" href="#contact">Get in touch</a>
+    <span class="tag">Professional Portfolio</span>
+    <h1>Hi, I'm Cherisphine<br><span>[Your Title]</span></h1>
+    <p>[One or two sentences on what you do and who you help.]</p>
+    <a class="btn" href="#portfolio">View My Work →</a>
   </div>
-  <img src="profile.png" alt="Portrait of Cherisphine Odhiambo Omiti">
-</header>
-
-<section id="about">
-  <h2>About me</h2>
-  <p>[Two or three sentences about your background, what you do and what you are looking for.]</p>
+  <div class="photo">
+    <img src="profile.png" alt="Portrait of Cherisphine Odhiambo Omiti">
+    <div class="script">Work<br>With<br>Purpose</div>
+  </div>
 </section>
 
-<section id="skills">
-  <h2>Skills</h2>
+<section class="grid">
+  <div class="card"><b>[0]</b>Projects completed</div>
+  <div class="card"><b>[0]</b>Clients served</div>
+  <div class="card"><b>[0]</b>Years of experience</div>
+  <div class="card"><b>[0]</b>Certifications</div>
+</section>
+
+<section id="about" class="two">
+  <div class="panel">Good Work<br>Good Mood</div>
+  <div>
+    <span class="tag">About Me</span>
+    <h2>Turning Goals Into Results</h2>
+    <p>[Your full name, background, strengths and what you are looking for.]</p>
+  </div>
+</section>
+
+<section id="services">
+  <span class="tag">My Services</span>
+  <h2>What I Do</h2>
   <div class="grid">
-    <div class="card"><h3>[Skill 1]</h3><p>[Short description]</p></div>
-    <div class="card"><h3>[Skill 2]</h3><p>[Short description]</p></div>
-    <div class="card"><h3>[Skill 3]</h3><p>[Short description]</p></div>
+    <div class="card"><span class="icon">✎</span><h3>[Service 1]</h3><p>[Short description]</p></div>
+    <div class="card"><span class="icon">◆</span><h3>[Service 2]</h3><p>[Short description]</p></div>
+    <div class="card"><span class="icon">▣</span><h3>[Service 3]</h3><p>[Short description]</p></div>
+    <div class="card"><span class="icon">★</span><h3>[Service 4]</h3><p>[Short description]</p></div>
   </div>
 </section>
 
-<section id="experience">
-  <h2>Experience and education</h2>
+<section id="portfolio">
+  <span class="tag">My Portfolio</span>
+  <h2>My Recent Projects</h2>
+  <div class="filters">
+    <button class="btn" data-f="all">All</button>
+    <button class="btn out" data-f="work">Work</button>
+    <button class="btn out" data-f="community">Community</button>
+  </div>
   <div class="grid">
-    <div class="card"><h3>[Role]</h3><p>[Organisation, years]</p></div>
-    <div class="card"><h3>[Qualification]</h3><p>[Institution, year]</p></div>
+    <div class="card project" data-c="work"><div class="thumb"></div><h3>[Project 1]</h3><p>[What you did]</p></div>
+    <div class="card project" data-c="work"><div class="thumb"></div><h3>[Project 2]</h3><p>[What you did]</p></div>
+    <div class="card project" data-c="community"><div class="thumb"></div><h3>[Project 3]</h3><p>[What you did]</p></div>
+    <div class="card project" data-c="community"><div class="thumb"></div><h3>[Project 4]</h3><p>[What you did]</p></div>
   </div>
 </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-  <p>Phone: [Your phone number]</p>
+<section id="contact" class="two">
+  <div>
+    <span class="tag">Get In Touch</span>
+    <h2>Let's Work Together</h2>
+    <p>Email: you@example.com<br>Phone: [Your number]<br>Location: [Town], Kenya</p>
+  </div>
+  <form id="form">
+    <input id="name" placeholder="Your name" required>
+    <textarea id="msg" rows="4" placeholder="Your message" required></textarea>
+    <button class="btn">Send Message →</button>
+  </form>
 </section>
+</main>
 
 <footer>© 2026 Cherisphine Odhiambo Omiti</footer>
+
+<script>
+const MY_EMAIL = "you@example.com";
+document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("out", x !== b));
+  document.querySelectorAll(".project").forEach(p =>
+    p.style.display = b.dataset.f === "all" || p.dataset.c === b.dataset.f ? "" : "none");
+});
+document.getElementById("form").onsubmit = e => {
+  e.preventDefault();
+  const n = document.getElementById("name").value;
+  const m = document.getElementById("msg").value;
+  location.href = `mailto:${MY_EMAIL}?subject=${encodeURIComponent("Message from " + n)}&body=${encodeURIComponent(m)}`;
+};
+</script>
 </body>
 </html>
